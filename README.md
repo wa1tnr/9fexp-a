@@ -1,1 +1,9 @@
-Sun Nov 29 10:04:22 PM UTC 2026
+# 9front experiments 2026
+
+A small system of related windows
+
+#### git/9fexp-a
+
+
+#### Sun 29 Nov 22:05:48 UTC 2026
+#### end.
