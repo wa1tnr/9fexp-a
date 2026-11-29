@@ -1,0 +1,10 @@
+#!/bin/rc
+
+window -r 10 10 1910 1070 \
+  -cd bin/rc \
+  rio -b -f \
+  /lib/font/bit/lucida/latin1CW.14.font \
+  -i _an_instance_aa
+
+# Fri Nov 27 23:15:14 GMT 2026
+
