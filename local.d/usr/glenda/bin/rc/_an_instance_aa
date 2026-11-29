@@ -1,0 +1,5 @@
+#!/bin/rc
+
+window  -cd /usr/glenda/ebooks.d -r   5 5 1885 1045 \
+  rio -b -i _prio_books
+
