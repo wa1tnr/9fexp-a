@@ -1,0 +1,11 @@
+#!/bin/rc
+window 55,55,417,272 stats -lmisce
+# window -miny 130 rio -b
+
+window -r 200 200 800 700 rio -b
+
+# run a system shell on the serial console
+~ $#console 0 || window -scroll console
+
+do_things_on_boot
+
