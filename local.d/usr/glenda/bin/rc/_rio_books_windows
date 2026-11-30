@@ -72,20 +72,3 @@ window -r 5 52 1869 1024 rc 'label my yinne;rc'
 window -r 2  2 1700   48 winwatch &
 # end.
 
-
-
-
-one two three abc you and me
-
-  cat _rio_books_windows | sed 5q | sha1sum
-
-dc0d9766e7f78957b2f585afe70ea37cca763c8c  -
-
-A mistake was found in the source material.  Specifically,
-a comment was not masked with a hash - so the file as found
-was invalid (there).  Did the fix; this could back propagate
-to the sha1sums taken so far (though that seems unlikely).
-
-Still: it is of note.
-
-
