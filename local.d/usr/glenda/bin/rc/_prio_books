@@ -1,0 +1,21 @@
+#!/bin/rc
+
+# I was called by  _an_instance_aa
+# with window dimensions of:
+# window -r 2 2 1800 980
+# label this rio container window for outsiders
+
+label books rio
+
+sleep 4
+
+#  _rio_books_windows &
+
+window -hide -cd /usr/glenda/ebooks.d rc -c _rio_books_windows &
+
+date > i.can.has._prio_books
+
+# end.
+
+
+
