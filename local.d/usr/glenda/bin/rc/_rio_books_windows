@@ -32,6 +32,30 @@ xxwindow -r 5 52 1869 1024 \
 # window -r 5   85 1869  210 rc -m _label_rolf &
 # window -r 5  220 1869 1028 rc -m _label_aa &
 
+# ACTIVE
+window -r 5 52 1869 1028 rc &
+
+# this was working: window -r 5 52 1869 1028 rc -m _label_rolf &
+# ACTIVE
+window -r 5 52 1869 1028 -m _label_rolf &
+
+# ACTIVE x2
+window -m (rc label tim top tepper) &
+window rc label nan nin none &
+
+# window -r 5 52 1869 1028 rc -c 'label my-shell ; exec rc -i' &
+
+# WORKS:
+
+# ACTIVE xmany
+
+
+
+window -r 5 52 1869 1024 -cd /usr/glenda/doofus rc 'label doofus aa ; rc'
+
+
+
+
 
 
 
