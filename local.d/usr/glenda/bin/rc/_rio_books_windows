@@ -17,6 +17,17 @@ xxwindow -r 5 52 1869 1024 \
    rc 'label helpful deed; date ; sleep 15 ; rc'
 
 
+# SAW THE DATE - rest not as expected:
+
+xxwindow -r 5 52 1869 1024 \
+  -cd /usr/glenda/bin/rc \
+  rc 'label helpful dd; date ; rc -c cat this_helpful_file.txt & sleep 7'
+
+
+
+# window -r 5   5 1870  210 rc &
+
+
 
 
 one two three abc you and me
