@@ -26,6 +26,11 @@ xxwindow -r 5 52 1869 1024 \
 
 
 # window -r 5   5 1870  210 rc &
+# window -r 5 220 1870 1025 rc &
+
+# window -r 2 2 1700 48 winwatch &
+# window -r 5   85 1869  210 rc -m _label_rolf &
+# window -r 5  220 1869 1028 rc -m _label_aa &
 
 
 
