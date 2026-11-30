@@ -3,6 +3,19 @@
 # do use 'wloc' a lot more to generate these:
 
 window -r 5 52 1869 1024 \
+  rc -m '_hay_yelp ; exec rc -i'
+
+# works but worried about final rc not mounted in same namespace:
+xxwindow -r 5 52 1869 1024 \
+  rc -m '_hay_yelp ; rc'
+
+xxxwindow -r 5 52 1869 1024 \
+  rc 'label helpful eight; date ; sleep 7 ; cat this_helpful_file_volc.txt ; rc'
+
+# this one is very nice:
+xxwindow -r 5 52 1869 1024 \
+   rc 'label helpful deed; date ; sleep 15 ; rc'
+
 
 
 
