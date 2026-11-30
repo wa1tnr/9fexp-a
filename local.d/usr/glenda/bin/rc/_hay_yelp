@@ -1,0 +1,18 @@
+#!/bin/rc
+
+cd /usr/glenda/ebooks.d
+    echo MARCO PAUL TIM KAITO BARNEY
+    label helpful MARCO TIM KAITO BARNEY_HOD
+    echo I am the no backslash variant
+    echo I seem to inherit the pwd from the caller - perhaps: _prio_books - not sure yet
+    echo here is my bin pwd:
+    /bin/pwd ; sleep 4
+    date ; sleep 7
+    cat this_helpful_file_volc.txt
+
+# enId,
+
+# rc -c 'cd /usr/glenda/ebooks.d ; label helpful four ; date ; sleep 7 ; cat this_helpful_file_volc.txt ; rc'
+
+# Sun Nov 29 16:29:48 GMT 2026
+
