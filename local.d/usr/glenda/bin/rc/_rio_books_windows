@@ -1,0 +1,13 @@
+#!/bin/rc
+
+# do use 'wloc' a lot more to generate these:
+
+window -r 5 52 1869 1024 \
+
+
+
+one two three abc you and me
+
+  cat _rio_books_windows | sed 5q | sha1sum
+
+dc0d9766e7f78957b2f585afe70ea37cca763c8c  -
