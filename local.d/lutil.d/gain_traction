@@ -9,3 +9,7 @@ cd ; mkdir ttt77.d ; \
     cd ttt77.d ; \
     git/clone https://github.com/wa1tnr/9fexp-a.git
 
+cd 9fexp-a ; git/branch dvlp-aa ; rc
+
+# echo you are in 9fexp-a on git/branch dvlp-aa
+
