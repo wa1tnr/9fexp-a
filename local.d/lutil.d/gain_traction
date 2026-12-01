@@ -2,7 +2,7 @@
 
 echo gain_traction - NOT TESTED
 echo unmount /n/9fat and LEAVE the directory first.
-echo cd ; unmount /n/9fat   after editing plan9.ini
+echo 'cd ; unmount /n/9fat   after editing plan9.ini'
 echo thus sayeth the google ai creature
 
 exit
