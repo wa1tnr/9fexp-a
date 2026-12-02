@@ -1,6 +1,11 @@
 #!/bin/sh
 
 echo    '      I am the first line you should see.'
+
+echo    '      I am the first line you should see.'
+echo    '      I am the first line you should see.'
+echo    '      I am the first line you should see.'
+echo    '      I am the first line you should see.'
 echo
 echo    '  fshalt is what shuts down 9front easily here.'
 echo
@@ -37,3 +42,13 @@ qemu-system-x86_64 -cpu host -m 1024 \
 exit 0
 
     # edit me up there: -net nic,model=virtio,macaddr=11:22:33:44:55:66 -net user \
+
+cat << _EOF__
+  3.3.1.1
+
+   qemu-img create -f qcow2 9front.qcow2.img 30G
+
+   macaddr=00:20:91:37:33:77 -net user
+_EOF__
+
+# end.
