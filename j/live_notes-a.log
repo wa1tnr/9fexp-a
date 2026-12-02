@@ -1,0 +1,100 @@
+Wed  2 Dec 21:48:49 UTC 2026
+
+Installation notes (requisite steps prior to taking on what this repository is mainly about).
+
+Generating a running system from distribution media.
+
+In addition to the dash(1) manual, these are supplemental notes
+meant to work with that manual.
+
+Much of this file is verbatim transcript from a running
+QEMU session.
+
+ - - -
+
+bootargs is (tcp, tls, il, local!device)[local!/dev/sd01/fs] !rc
+% mouseport=ps2intellimouse
+% vgasize=1024x768x32
+% monitor=vesa
+% exit
+bootargs is (tcp, tls, il, local!device)[local!/dev/sd01/fs]
+user[glenda]:
+
+and now a GUI starts. ;)
+
+rio -b in a new or existing window, then drag a frame.
+That will give a nice dark background rc shell terminal
+(a rio window running a terminal).
+
+rio -b -f /lib/font/bit/lucida/latin1CW.14.font
+(w 1920x1080x32 active as vgasize)
+(use 10 pt not 14pt for smaller dimensions)
+
+term% inst/start
+Task to do [mountfs]: configfs
+File system (cwfs64x, hjfs, gefs)[cwfs64x]:
+
+Task to do [mountfs]: partdisk
+
+Disk to partition (sd00, sd01)[no default]: sd00
+
+Install mbr or gpt (mbr, gpt)[no default]: mbr
+
+This is disk/fdisk; use it to create a Plan 9 partition.
+If there is enough room, a Plan 9 partition will be
+suggested; you can probably just type 'w' and then 'q'.
+
+>>> w
+>>> q
+
+Task to do [mountfs]: prepdisk
+
+The following Plan 9 disk partitions were found.
+/dev/sd00/plan9
+  empty     0 62910477   (62910477 sectors, 29.99 GB)
+
+/dev/sd01/plan9
+  9fat
+  nvram
+  fs
+
+Plan 9 partition to subdivide (/dev/sd00/plan9,
+/dev/sd01/plan9)[no default]: /dev/sd00/plan9
+
+a report here, not transcribed.
+
+>>> w
+>>> q
+
+
+4.3.9 mountfs
+
+Please choose your cwfs64x partitions
+
+/dev/sd00/fscache
+
+Cwfs cache partition (/dev/sd00/fscache)[/dev/sd00/fscache]:
+/dev/sd00/fsworm
+
+Cwfs worm partition (/dev/sd00/fsworm)[/dev/sd00/fsworm]:
+/dev/sd00/other
+
+Cwfs other partition (/dev/sd00/other)[/dev/sd00/other]:
+Ream the filesystem? (yes, no)[yes]: yes
+Starting cwfs64x file server for /dev/sd00/fscache
+Reaming filesystem
+
+
+confignet is likely to be next.
+
+use automatic for confignet.
+
+mountdist
+
+The rest comes from dash1 manual and was not documented
+in this file today.
+
+
+
+
+end.
