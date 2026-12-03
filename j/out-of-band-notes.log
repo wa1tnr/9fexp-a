@@ -1,0 +1,61 @@
+Thu  3 Dec 16:46:05 UTC 2026
+
+man 1 dash preplanning
+
+  4.3.5  inst/start
+  4.3.6  configfs  -  try cwfs64x
+  4.3.7  partdisk
+
+     just know that 0 is the new image,
+           and that 1 is the distribution media.
+
+   so if it says sd00 and sd01 take sd00 as that
+   is the target volume (the lower numbered one).
+
+   answer 'mbr' when asked about gpt or mbr.
+   use 'w' and 'q' (write and quit)
+   .. at the >>> prompts.
+
+      thus ends  4.3.7  partdisk (for reference
+      and to avoid scrolling back to see that).
+
+  4.3.8  prepdisk - also ends with a 'w' and 'q'.
+
+         and the offered volumes end in /plan9
+
+  4.3.9  mountfs - this is the nag prompt all along.
+
+         was ignored.  Now it will be active.
+
+         This is 'the one' where fscache, fsworm,
+         and 'other' are offered.
+ 
+         It also offers to ream.  Type 'yes' to that.
+
+
+  4.3.10  does not exist.
+
+  4.3.11  confignet - say automatic
+  4.3.12  mountdist - accept the root '/'
+
+          You type the forward slash once.  Then
+          (as usual) press ENTER.
+
+  4.3.13  copydist - just type it and press ENTER.
+
+  4.3.14  ndbsetup - it will let you accept cirno.
+
+  4.3.15  tzsetup - GMT but can be whatever.
+
+          Note: if tzsetup is called too early it
+          just offers US_Eastern, a red flag that
+          some sequence went wrong (you asked for
+          wrong thing).
+
+  4.3.16  bootsetup - it is the partition path that
+          ends in 9fat
+
+  4.3.17  finish.
+
+
+end.

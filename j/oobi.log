@@ -1,0 +1,40 @@
+Thu  3 Dec 21:04:48 UTC 2026
+
+  4.3.5   inst/start
+  4.3.6   configfs   cwfs64x
+  4.3.7   partdisk   sd00 mbr w q
+  4.3.8   prepdisk   /plan9 w q
+  4.3.9   mountfs    fscache fsworm other ream yes
+  4.3.10  does not   exist.
+  4.3.11  confignet  automatic
+  4.3.12  mountdist  root '/'
+  4.3.13  copydist
+  4.3.14  ndbsetup   cirno
+  4.3.15  tzsetup    GMT
+  4.3.16  bootsetup  /9fat
+master boot yes
+mark active yes
+  4.3.17  finish.
+
+
+This list was compact enough to work with easily.
+
+Began to mark each choice in-context:
+
+next: partdisk
+now:  configfs
+
+That way, when a large text dump scrolls a reference
+off screen, tracking what is going on now and what
+must immediately follow got easier.
+
+This idea exploits the basics of rc+rio: it is an
+editable document along with an execution shell
+environment. Annotating in-context helps quite a
+bit when so much information is being put into that
+session by automated scripts (in the form of messages
+meant to provide additional situational awareness).
+
+out of band file existed before this file was created ;)
+
+end.
